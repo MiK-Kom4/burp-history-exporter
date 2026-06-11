@@ -1,0 +1,8 @@
+.gradle/
+build/
+exports/
+*.jsonl
+*.csv
+*.har
+*.class
+
